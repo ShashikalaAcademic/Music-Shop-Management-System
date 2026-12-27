@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.19.1.final using JasperReports Library version 6.19.1-867c00bf88cd4d784d404379d6c05e1b419e8a4c  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="GRN" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="7a5c9b49-9dc5-422a-ac69-e92cf61ef530">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<style name="Title" forecolor="#FFFFFF" fontName="Times New Roman" fontSize="50" isBold="false"/>
+	<style name="SubTitle" forecolor="#CCCCCC" fontName="Times New Roman" fontSize="18" isBold="false"/>
+	<style name="Column header" forecolor="#666666" fontName="Times New Roman" fontSize="14" isBold="true"/>
+	<style name="Detail" mode="Transparent" fontName="Times New Roman"/>
+	<style name="Row" mode="Transparent" fontName="Times New Roman" pdfFontName="Times-Roman">
+		<conditionalStyle>
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+			<style mode="Opaque" backcolor="#F0EFEF"/>
+		</conditionalStyle>
+	</style>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="COLUMN_0" class="java.lang.String"/>
+	<field name="COLUMN_1" class="java.lang.String"/>
+	<field name="COLUMN_2" class="java.lang.String"/>
+	<field name="COLUMN_3" class="java.lang.String"/>
+	<field name="COLUMN_4" class="java.lang.String"/>
+	<field name="COLUMN_5" class="java.lang.String"/>
+	<field name="COLUMN_6" class="java.lang.String"/>
+	<field name="COLUMN_7" class="java.lang.String"/>
+	<field name="COLUMN_8" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="102" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="0" y="0" width="721" height="66" backcolor="#000000" uuid="d8d9e644-3a32-491d-97cb-a277aff17133"/>
+				<staticText>
+					<reportElement style="Title" x="0" y="0" width="500" height="66" uuid="27d8f6ee-f0a9-44f6-a160-1763c3b00f30"/>
+					<box topPadding="4" leftPadding="4" bottomPadding="4" rightPadding="4"/>
+					<textElement verticalAlignment="Bottom">
+						<font isBold="false"/>
+					</textElement>
+					<text><![CDATA[Goods Received Note]]></text>
+				</staticText>
+				<staticText>
+					<reportElement style="SubTitle" x="370" y="37" width="316" height="29" uuid="cfa21334-0634-4605-9ea7-aca4981f67e4"/>
+					<textElement textAlignment="Right">
+						<font size="22" isBold="false"/>
+					</textElement>
+					<text><![CDATA[Shashi Music Shop]]></text>
+				</staticText>
+			</frame>
+			<frame>
+				<reportElement mode="Opaque" x="0" y="70" width="721" height="32" forecolor="#000000" backcolor="#FFFFFF" uuid="b0c895f6-6dbd-477d-9858-9ad66af087e1"/>
+				<textField pattern="EEEEE dd MMMMM yyyy">
+					<reportElement x="10" y="10" width="120" height="20" forecolor="#080101" uuid="a33fce3b-20c1-4696-873a-fe134d1e7d88"/>
+					<textElement textAlignment="Right">
+						<font size="12"/>
+					</textElement>
+					<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="60" splitType="Stretch">
+			<staticText>
+				<reportElement x="5" y="13" width="75" height="30" uuid="5ec7dcbb-9961-43d9-8869-617892749f48"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Category]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="80" y="13" width="80" height="30" uuid="ed9ed82a-876a-420a-92dd-a13359aa4846"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Product Id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="160" y="13" width="90" height="30" uuid="832e87da-fce3-485e-b566-ff663a5f9278"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Brand]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="250" y="13" width="80" height="30" uuid="ec22d588-7324-40e4-8217-c9ae097e9610"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="330" y="13" width="80" height="30" uuid="4f8e178e-3481-40bc-a46d-2966d2df9db8"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Quantity]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="410" y="13" width="90" height="30" uuid="601c2e66-1358-4aeb-9923-f338b53ad08e"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Buying Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="500" y="13" width="100" height="30" uuid="9b0bc162-93b5-4a95-b8c7-55ab23f6a591"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Seling Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="600" y="13" width="97" height="30" uuid="10f644f7-3476-4bbb-8a4b-e5ba8c6b0538"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[MFD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="697" y="13" width="105" height="30" uuid="c04f7985-d96e-4fab-acb4-38b85aba8802"/>
+				<textElement textAlignment="Center">
+					<font fontName="Segoe UI Semibold" size="13"/>
+				</textElement>
+				<text><![CDATA[Total]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="80" splitType="Stretch">
+			<frame>
+				<reportElement style="Row" mode="Opaque" x="0" y="0" width="797" height="18" backcolor="#808080" uuid="34a2ae4b-4055-476b-8676-d499f6af510b"/>
+			</frame>
+			<textField>
+				<reportElement x="2" y="30" width="78" height="30" uuid="45a7c313-9e74-4a91-92d0-b9d0a7644d4f">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c595f29f-f719-4491-8a43-4241f0a023ba"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{COLUMN_0}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="80" y="30" width="80" height="30" uuid="ab3a0916-5f4b-4f0b-b67b-13e955f9a264">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2b473b84-8820-45d9-809d-2b0edad378c9"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="160" y="30" width="90" height="30" uuid="b5696d75-9cc3-402b-9593-18dc6f46df25">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="98cd100f-5fd3-426c-bace-b4d26419edd0"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="30" width="79" height="30" uuid="434f313c-45aa-447f-8d27-9f943003edc0">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fceea33c-190a-40f0-a720-d832a8d835dc"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="330" y="30" width="80" height="30" uuid="f1c50ad4-5491-4642-a609-ee18a14e2283">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8517df85-2252-421f-aa7e-485ca44c73ee"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="30" width="90" height="30" uuid="d3a76555-6b58-401d-a53c-01f99e9478b0">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="5109b509-1f7c-4319-8976-761b0cb4cf22"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="500" y="30" width="100" height="30" uuid="0aa4575f-5ec4-4fc3-b2df-557239d27bb4">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bb3189fe-88cf-4dbd-9d06-d5b3502dd5fd"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_6}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="600" y="30" width="97" height="30" uuid="887f1a40-fcf8-46ae-8f9d-70d209005f4a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4230a247-9a95-42a1-84a3-2f8697469872"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_7}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="699" y="30" width="100" height="30" uuid="cbcb5a9e-dbb1-4143-bc6d-22ad6e4cbad7">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="399492c0-2bb5-432b-bec2-67f19fb3a2a9"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{COLUMN_8}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="21" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="0" width="802" height="4" uuid="501ac6c4-e9d4-43cb-ba6b-7f2f44394cf3"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="25" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="0" y="0" width="802" height="25" forecolor="#D0B48E" backcolor="#000000" uuid="ffb10ec8-0371-4545-8eaa-96d62ad3cec0"/>
+				<textField evaluationTime="Report">
+					<reportElement style="Column header" x="757" y="3" width="40" height="20" forecolor="#FFFFFF" uuid="b5521ea6-5f36-4864-856f-58d0bcd011f2"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Column header" x="677" y="3" width="80" height="20" forecolor="#FFFFFF" uuid="e625ea3c-1741-4cfe-81cf-fbbdd00162c8"/>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+				</textField>
+				<textField pattern="EEEEE dd MMMMM yyyy">
+					<reportElement style="Column header" x="2" y="3" width="197" height="20" forecolor="#FFFFFF" uuid="0c9f7e91-d3f5-47f9-82b7-0b2b3a43a5d6"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
